@@ -7,8 +7,7 @@ Currectness - tests to check which graph gives a better results (or the same if 
 currectness java: (https://prnt.sc/24o7y5f)	<br>					
 currectness python: (https://prnt.sc/24op5ce) <br>
 
-		![currectness compare](https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png)
-
+![currectness compare](https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png)
 
 
 
