@@ -10,7 +10,7 @@ currectness python: (https://prnt.sc/24op5ce) <br>
                                             currectness compare:
 
 
-<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png" width="500" height="300>
+<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png" width="500" height="300">
 <br>
 
 
