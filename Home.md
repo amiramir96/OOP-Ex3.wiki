@@ -4,7 +4,7 @@ here we gonna make comparasion between the java assigment(EX2) to the python ass
 
 Currectness - tests to check which graph gives a better results (or the same if there is one absolute solution):
 
-currectness java						
+currectness java: (https://prnt.sc/24o7y5f)						
 
 
 						
