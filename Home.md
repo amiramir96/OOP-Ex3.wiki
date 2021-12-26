@@ -14,4 +14,4 @@ currectness java
 
 Performance - tests on the same graphs and check ONLY running time, <br> this category goal is to compare running time on bigger graph than the standart:
 
-java: ![performance_java_test](https://prnt.sc/24o7sqf)
+java: (https://prnt.sc/24o7sqf)
