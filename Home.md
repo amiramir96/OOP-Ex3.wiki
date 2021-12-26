@@ -6,9 +6,9 @@ Currectness - tests to check which graph gives a better results (or the same if 
 
 currectness java: (https://prnt.sc/24o7y5f)	<br>					
 currectness python: (https://prnt.sc/24op5ce) <br>
-
-![currectness compare]<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png" width="200" height="200">
-
+<br>
+![currectness compare]<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png" width="300" height="300">
+<br>
 
 
 Performance - tests on the same graphs and check ONLY running time, <br> this category goal is to compare running time on bigger graph than the standart:
