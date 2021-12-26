@@ -1,6 +1,12 @@
 Welcome to the OOP-Ex3 wiki!
 
-here we gonna make comparasion between the java assigment(EX2) to the python assigment(EX3) pefromances
+here we gonna make comparasion between the java assigment(EX2) to the python assigment(EX3) pefromances <br>
+
+PC for the test details: <br>
+- the pc is 4 (or 5) years old. <br>
+- cpu - intel 7700 i7 <br>
+- 16 GB RAM <br>
+
 
 Currectness - tests to check which graph gives a better results (or the same if there is one absolute solution):
 
