@@ -4,15 +4,15 @@ here we gonna make comparasion between the java assigment(EX2) to the python ass
 
 Currectness - tests to check which graph gives a better results (or the same if there is one absolute solution):
 
-currectness java: (https://prnt.sc/24o7y5f)						
-currectness python: 
+currectness java: (https://prnt.sc/24o7y5f)	<br>					
+currectness python: (https://prnt.sc/24op5ce) <br>
 
-						
+		![currectness compare](https://prnt.sc/24op5ce)
 
 
 
 
 Performance - tests on the same graphs and check ONLY running time, <br> this category goal is to compare running time on bigger graph than the standart:
 
-performance java: (https://prnt.sc/24o7sqf)
+performance java: (https://prnt.sc/24o7sqf) <br>
 Performance python: 
