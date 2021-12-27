@@ -17,8 +17,8 @@ correctness python: (https://prnt.sc/24op5ce) <br>
 both of the projects, in java and in python codes - gave the same results at all of the functions in measure of correctness.<br>
 the only diffrence is at the TSP algorithm which we implemented it in another way so the results is abit diff and better for the python programme. <br>
 
-<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png" width="500" height="300">
-<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/correctness%20compare%20-%20TSP.png" width="500" height"300">
+<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/currectness%20compare.png" width="400" height="250">
+<img src="https://github.com/amiramir96/OOP-Ex3/blob/main/wiki%20images/correctness%20compare%20-%20TSP.png" width="400" height"250">
 <br>
 the conclusion is - TSP of python works better, but both of the programmes grants correct results at all of the categories. <br>
 
