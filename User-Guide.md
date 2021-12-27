@@ -14,5 +14,17 @@ After pressing it the center will be calculated and painted green, and the min-m
 To find the shortest path between 2 nodes simply choose your nodes by clicking on them and then press `SHORTEST PATH`, the distance will be showen on the button and the path will turn blue.  
 
 Example: shortest path from 7 to 0  
-![shortest path 7,1](
-https://github.com/amiramir96/OOP-Ex3/blob/e4b7fe0131f78d85d9e7abb5aa1920f5e333df19/wiki%20images/shortest_7_to_0.jpg)
+![shortest path 7,1](https://github.com/amiramir96/OOP-Ex3/blob/e4b7fe0131f78d85d9e7abb5aa1920f5e333df19/wiki%20images/shortest_7_to_0.jpg)
+
+## Find TSP 
+The TSP function allows you to find the shortest route that goes throgh specific nodes in the graph (the algorithm is not optimal, but pretty good).  
+To activate the algorithm, chose your node (at least 2) and press the `TSP` button. The overall distance of the path will be shoen on the button, and the path will turn blue.
+
+Example: TSP for nodes 1,5,9  
+![tsp example](https://github.com/amiramir96/OOP-Ex3/blob/e4b7fe0131f78d85d9e7abb5aa1920f5e333df19/wiki%20images/tsp_1_5_9.jpg)
+
+## Reset 
+If you misclicked, regret what you did or just what to start fresh- press the `RESET` button. This will bring you back to the main window.
+
+
+Have Fun!
